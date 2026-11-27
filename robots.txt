@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+Sitemap: https://greendoorbakery.vercel.app/sitemap.xml

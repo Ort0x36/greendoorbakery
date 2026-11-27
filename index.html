@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Green Door Bakery · Bread, cakes and pastries in Stoneybatter, Dublin 7</title>
+<meta name="description" content="Neighbourhood bakery at 91 Manor Street, Stoneybatter, Dublin 7, since 2012. Breads, cakes, pastries, sambos and Badger &amp; Dodo coffee. Ask the bakery to keep something for you on WhatsApp.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://greendoorbakery.vercel.app/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#565656">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IE">
+<meta property="og:site_name" content="The Green Door Bakery">
+<meta property="og:title" content="The Green Door Bakery · Stoneybatter, Dublin 7">
+<meta property="og:description" content="Breads, cakes, pastries and sambos on Manor Street since 2012. Ask the bakery to keep something for you.">
+<meta property="og:url" content="https://greendoorbakery.vercel.app/">
+<meta property="og:image" content="https://greendoorbakery.vercel.app/og-image.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Green Door Bakery logo, a drawing of the shopfront with the green door, and photos of bread and pastries">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"The Green Door Bakery","url":"https://greendoorbakery.vercel.app/","image":"https://greendoorbakery.vercel.app/og-image.jpg","logo":"https://greendoorbakery.vercel.app/logo.svg","telephone":"+353 89 474 9792","foundingDate":"2012","address":{"@type":"PostalAddress","streetAddress":"91 Manor Street, Stoneybatter","addressLocality":"Dublin","addressRegion":"Dublin 7","postalCode":"D07 RK80","addressCountry":"IE"},"geo":{"@type":"GeoCoordinates","latitude":53.3513455,"longitude":-6.2831601},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"07:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"09:00","closes":"15:00"}],"servesCuisine":"Bakery","sameAs":["https://www.instagram.com/thegreendoorbakery/","https://www.facebook.com/The-Green-Door-Bakery-744301338928173/"]}</script>
+<style>
+:root{
+ --grafite:#565656;--grafiteD:#3E3E3D;--grafiteDD:#2F2F2E;
+ --giz:#F4F3EE;--gizS:#C9C8C1;
+ --porta:#A3CBA7;--portaL:#CFE4D1;--verde:#2F5E3A;--verdeT:#E9F2EA;
+ --creme:#FAF8F2;--papel:#FFFFFF;--linha:#E1DDD2;
+ --tinta:#2A2A29;--suave:#5C5B57;
+ --luz:#F6D58E;
+ --serif:"Young Serif",Georgia,serif;--sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+ --r:14px;--sombra:0 1px 2px rgba(0,0,0,.06),0 10px 30px -12px rgba(0,0,0,.25);
+ --wrap:1160px;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;font:400 17px/1.6 var(--sans);color:var(--tinta);background:var(--creme);overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;margin:0;letter-spacing:-.005em;text-wrap:balance}
+p{margin:0}
+:focus-visible{outline:3px solid var(--porta);outline-offset:3px;border-radius:6px}
+.claro :focus-visible{outline-color:var(--verde)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:8px;top:8px;background:var(--papel);color:var(--tinta);padding:10px 14px;border-radius:8px;z-index:50;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.skip:focus{clip-path:none;width:auto;height:auto}
+.k{font:600 13px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;border:2px solid transparent;font:600 16px/1.2 var(--sans);text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-porta{background:var(--porta);color:var(--grafiteDD)}
+.btn-porta:hover{background:var(--portaL)}
+.btn-linha{border-color:rgba(244,243,238,.55);color:var(--giz)}
+.btn-linha:hover{border-color:var(--giz);background:rgba(244,243,238,.08)}
+.btn-escuro{background:var(--grafiteD);color:var(--giz)}
+.btn-escuro:hover{background:var(--grafiteDD)}
+.btn-contorno{border-color:var(--grafite);color:var(--tinta);background:transparent}
+.btn-contorno:hover{background:var(--grafite);color:var(--giz)}
+
+/* topo */
+.lousa{background:var(--grafite);color:var(--giz);position:relative}
+.lousa::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+ background:radial-gradient(1200px 500px at 70% 0%,rgba(255,255,255,.06),transparent 60%),radial-gradient(900px 400px at 0% 100%,rgba(0,0,0,.12),transparent 60%)}
+header.top{position:relative;z-index:2}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.marca .m{width:58px;height:58px;flex:none;border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px rgba(244,243,238,.18)}
+.marca span{font:500 14px/1.3 var(--sans);color:var(--gizS)}
+.marca b{display:block;font:400 18px/1.2 var(--serif);color:var(--giz)}
+nav.menu{display:flex;align-items:center;gap:6px}
+nav.menu a{text-decoration:none;font-weight:500;font-size:15px;padding:10px 12px;border-radius:8px;color:var(--giz)}
+nav.menu a:hover{background:rgba(244,243,238,.08)}
+nav.menu .btn{margin-left:8px;min-height:44px;padding:10px 18px;font-size:15px}
+
+.hero{position:relative;z-index:1;padding:28px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.02fr .98fr;gap:40px;align-items:center}
+.hero .wrap>*{min-width:0}
+.estado{display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 12px;border-radius:999px;background:rgba(0,0,0,.18);font:500 15px/1.3 var(--sans);color:var(--giz)}
+.estado i{width:10px;height:10px;border-radius:50%;background:#C9C8C1;flex:none}
+.aberto .estado i{background:var(--porta);box-shadow:0 0 0 4px rgba(163,203,167,.25)}
+.hero h1{font-size:clamp(38px,5.6vw,66px);margin:22px 0 20px;color:#fff}
+.hero h1 em{font-style:normal;color:var(--porta)}
+.hero .lead{font-size:19px;line-height:1.6;color:#E6E5DF;max-width:34em}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.fachada{position:relative;max-width:540px;margin:0 auto;width:100%}
+.fachada .gd{width:100%;height:auto}
+.placa{margin:6px auto 0;text-align:center;font:400 20px/1.3 var(--serif);color:var(--giz)}
+.placa small{display:block;font:500 14px/1.4 var(--sans);color:var(--gizS);margin-top:4px}
+/* a porta verde abre quando a padaria está aberta */
+.gd-porta{transform-box:fill-box;transform-origin:0% 50%;transition:transform 1.4s cubic-bezier(.3,.7,.2,1)}
+.aberto .gd-porta{transform:skewY(-7deg) scaleX(.36)}
+.gd-luz,.gd-vitrine,.gd-raios{transition:opacity 1.2s ease .3s}
+.gd-luz{opacity:0}.aberto .gd-luz{opacity:1}
+.gd-vitrine{opacity:0}.aberto .gd-vitrine{opacity:.13}
+.gd-raios{opacity:.25}.aberto .gd-raios{opacity:1}
+.faixa{position:relative;z-index:1;border-top:1px solid rgba(244,243,238,.16);background:var(--grafiteD)}
+.faixa ul{list-style:none;margin:0 auto;padding:14px 24px;max-width:var(--wrap);display:flex;flex-wrap:wrap;justify-content:center;gap:6px 20px;font:400 18px/1.4 var(--serif);color:var(--giz)}
+.faixa li{display:flex;align-items:center}
+.faixa li+li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--porta);margin-right:20px}
+
+/* seções */
+section{padding:88px 0}
+.cab{max-width:640px;margin-bottom:40px}
+.cab .k{color:var(--verde)}
+.cab h2{font-size:clamp(32px,4.2vw,48px);margin:10px 0 14px}
+.cab p{color:var(--suave);font-size:18px}
+.lousa .cab .k{color:var(--porta)}
+.lousa .cab p{color:#E0DFD8}
+
+/* vitrine com fotos */
+.janela{display:grid;grid-template-columns:1.15fr 1fr 1fr;grid-template-rows:auto auto;gap:10px;background:var(--grafite);padding:10px;border-radius:18px;box-shadow:var(--sombra)}
+.vid{position:relative;overflow:hidden;border-radius:8px;background:var(--grafiteD);min-width:0;display:flex;flex-direction:column;min-height:330px}
+.vid img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.vid.alto{grid-row:span 2}
+.vid .et{position:relative;margin-top:auto;padding:46px 18px 16px;background:linear-gradient(to top,rgba(20,20,19,.86) 30%,rgba(20,20,19,0));color:#fff}
+.vid h3{font-size:26px}
+.vid p{font-size:15.5px;line-height:1.5;color:#ECEBE6;margin-top:4px}
+.vid .mais{margin-top:12px;min-height:44px;padding:9px 16px;font-size:15px;background:rgba(244,243,238,.94);color:var(--grafiteDD)}
+.vid .mais:hover{background:#fff}
+.vid.giz{background:var(--grafiteD);justify-content:center;padding:28px;color:var(--giz)}
+.vid.giz h3{font-size:34px;color:#fff}
+.vid.giz p{font-size:17px;color:#E3E2DC;margin-top:10px}
+.vid.giz .tr{width:72px;height:2px;background:var(--porta);margin:16px 0 4px}
+.nota-janela{margin-top:14px;color:var(--suave);font-size:15px}
+
+/* separar (ideia principal) */
+.separar{overflow:hidden}
+.separar .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}
+.separar .wrap>*{min-width:0}
+.passos{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:16px;counter-reset:p}
+.passos li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;color:#E8E7E1}
+.passos li::before{counter-increment:p;content:counter(p);width:44px;height:44px;border-radius:50%;border:2px solid var(--porta);display:grid;place-items:center;font:400 20px/1 var(--serif);color:var(--porta)}
+.passos b{display:block;color:#fff;font-weight:600}
+.aviso-feriado{margin-top:26px;padding:14px 16px;border-left:3px solid var(--porta);background:rgba(0,0,0,.14);border-radius:0 10px 10px 0;font-size:15.5px;color:#E3E2DC}
+.aviso-feriado a{color:var(--porta)}
+
+.saco{position:relative;background:var(--papel);color:var(--tinta);border-radius:6px 6px 16px 16px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);padding:0 0 26px}
+.saco::before{content:"";display:block;height:18px;border-radius:6px 6px 0 0;background:
+ linear-gradient(135deg,var(--grafite) 25%,transparent 25%) -9px 0/18px 18px,linear-gradient(225deg,var(--grafite) 25%,transparent 25%) -9px 0/18px 18px;background-color:#EFECE3}
+.saco-top{display:flex;align-items:center;gap:14px;padding:18px 26px 0}
+.saco-top .m{width:52px;height:52px;flex:none;border-radius:8px;overflow:hidden}
+.saco-top p{font:400 20px/1.25 var(--serif)}
+.saco-top small{display:block;font:500 13.5px/1.4 var(--sans);color:var(--suave)}
+.abas{display:grid;grid-template-columns:1fr 1fr;margin:20px 26px 0;background:#F1EEE6;border-radius:12px;padding:4px}
+.abas button{min-height:46px;border:0;background:transparent;border-radius:9px;font-weight:600;font-size:15.5px;cursor:pointer;color:var(--suave)}
+.abas button[aria-selected="true"]{background:var(--papel);color:var(--tinta);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.painel{padding:6px 26px 0}
+fieldset{border:0;padding:0;margin:22px 0 0;min-width:0}
+legend,.rot{display:block;font:600 15px/1.3 var(--sans);margin-bottom:10px;padding:0}
+legend small,.rot small{font-weight:400;color:var(--suave)}
+.itens{list-style:none;margin:0;padding:0;border-top:1px solid var(--linha)}
+.itens li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--linha);min-width:0}
+.itens .nome{min-width:0}
+.itens .nome b{display:block;font-weight:600}
+.itens .nome span{font-size:14px;color:var(--suave)}
+.qtd{display:flex;align-items:center;gap:4px;flex:none}
+.qtd button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--linha);background:var(--creme);font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.qtd button:hover{border-color:var(--grafite)}
+.qtd button:disabled{opacity:.35;cursor:default}
+.qtd output{min-width:26px;text-align:center;font-weight:700;font-size:17px}
+.itens li.tem{background:linear-gradient(90deg,var(--verdeT),transparent 80%)}
+.itens li.tem .nome b{color:var(--verde)}
+textarea,input[type=text],input[type=date],select{width:100%;min-height:48px;padding:11px 14px;border:1.5px solid #CFCBBF;border-radius:10px;background:var(--papel);font-size:16px}
+textarea{min-height:84px;resize:vertical;line-height:1.5}
+textarea:focus,input:focus,select:focus{border-color:var(--verde);outline:none;box-shadow:0 0 0 3px rgba(47,94,58,.18)}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.duas>*{min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative}
+.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border-radius:999px;border:1.5px solid #CFCBBF;font-size:15px;font-weight:500;background:var(--papel)}
+.chips input:checked+span{background:var(--grafite);border-color:var(--grafite);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--verde);outline-offset:2px}
+.recibo{margin-top:22px;background:var(--grafite);color:var(--giz);border-radius:12px;padding:16px 18px}
+.recibo .k{color:var(--porta);font-size:12px}
+.recibo pre{margin:8px 0 0;white-space:pre-wrap;word-break:break-word;font:400 15px/1.55 var(--sans)}
+.enviar{display:flex;width:100%;margin-top:16px}
+.falta{margin-top:10px;font-size:14.5px;color:#8A2F22;font-weight:500}
+.prev{margin-top:10px;font-size:13.5px;color:var(--suave);text-align:center}
+
+/* história */
+.historia .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.historia .wrap>*{min-width:0}
+.historia .ano{font:400 clamp(84px,11vw,140px)/.9 var(--serif);color:var(--porta);-webkit-text-stroke:0;margin-bottom:8px}
+.historia h2{font-size:clamp(30px,3.6vw,42px);margin:6px 0 18px}
+.historia .txt p+p{margin-top:14px}
+.historia .txt p{color:#3B3B39}
+.provas{display:grid;gap:14px}
+.prova{background:var(--papel);border:1px solid var(--linha);border-radius:var(--r);padding:22px 24px}
+.prova blockquote{margin:0;font:400 21px/1.4 var(--serif)}
+.prova cite{display:block;margin-top:10px;font:500 14.5px/1.4 var(--sans);font-style:normal;color:var(--suave)}
+.prova cite a{color:var(--verde)}
+.prova.g{display:flex;align-items:center;gap:18px;background:var(--grafite);color:#fff;border:0}
+.prova.g .n{font:400 54px/1 var(--serif);color:#fff}
+.estrelas{display:flex;gap:2px;color:var(--luz)}
+.estrelas svg{width:20px;height:20px}
+.prova.g p{font-size:15px;color:#E3E2DC;margin-top:4px}
+
+/* ano */
+.ano-sec{background:var(--verdeT)}
+.ano-sec .cab .k{color:var(--verde)}
+.datas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.data{background:var(--papel);border-radius:var(--r);overflow:hidden;box-shadow:var(--sombra);display:flex;flex-direction:column;min-width:0}
+.data .mes{padding:22px 24px 0;font:600 13px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--verde)}
+.data h3{padding:6px 24px 0;font-size:28px}
+.data p{padding:10px 24px 24px;color:#3B3B39}
+.data q{font-style:italic}
+.data img{width:100%;height:220px;object-fit:cover;margin-top:auto}
+.data .cartaz{margin-top:auto;height:220px;background:var(--grafite);display:grid;place-items:center;padding:20px;text-align:center;color:var(--giz)}
+.data .cartaz b{display:block;font:400 26px/1.2 var(--serif);color:#fff}
+.data .cartaz span{display:inline-block;margin-top:12px;padding:8px 16px;background:var(--porta);color:var(--grafiteDD);border-radius:4px;font-weight:700;letter-spacing:.04em}
+.ano-sec .rodape-sec{margin-top:24px;color:var(--suave)}
+.ano-sec .rodape-sec a{color:var(--verde);font-weight:600}
+
+/* onde */
+.onde .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.onde .wrap>*{min-width:0}
+.onde address{font-style:normal;font:400 26px/1.35 var(--serif);color:#fff;margin:6px 0 6px}
+.onde .eir{color:var(--gizS);font-size:16px}
+.onde .acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.onde .redes{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.onde .redes a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border-radius:10px;text-decoration:none;color:var(--giz);background:rgba(0,0,0,.16)}
+.onde .redes a:hover{background:rgba(0,0,0,.28)}
+.onde .redes svg{width:20px;height:20px}
+.horas{background:var(--grafiteD);border-radius:var(--r);padding:8px 24px 18px}
+.horas table{width:100%;border-collapse:collapse}
+.horas td{padding:12px 0;border-bottom:1px solid rgba(244,243,238,.12);font-size:17px}
+.horas td+td{text-align:right;font-variant-numeric:tabular-nums}
+.horas tr.hoje td{color:var(--porta);font-weight:600}
+.horas tr.hoje td:first-child::after{content:"  today";font-weight:500;font-size:13px;letter-spacing:.06em;color:var(--gizS)}
+.horas .agora{margin-top:14px;display:flex;align-items:center;gap:10px;color:var(--giz)}
+.horas .agora i{width:10px;height:10px;border-radius:50%;background:#C9C8C1}
+.aberto .horas .agora i{background:var(--porta)}
+.horas small{display:block;margin-top:10px;color:var(--gizS);font-size:14px}
+
+footer{background:var(--grafiteDD);color:var(--gizS);padding:36px 0 40px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between}
+footer .m{width:48px;height:48px;border-radius:8px;overflow:hidden;flex:none}
+footer .l{display:flex;gap:14px;align-items:center;min-width:0}
+footer a{color:var(--giz)}
+footer p+p{margin-top:2px}
+
+.barra{display:none}
+@media (max-width:980px){
+ .hero .wrap,.separar .wrap,.historia .wrap,.onde .wrap{grid-template-columns:1fr}
+ .hero .wrap{gap:20px}
+ .fachada{max-width:440px;order:-1}
+ .janela{grid-template-columns:1fr 1fr}
+ .vid.alto{grid-row:auto;grid-column:span 2;min-height:360px}
+ .datas{grid-template-columns:1fr 1fr}
+ .datas .data:last-child{grid-column:span 2}
+ nav.menu a:not(.btn){display:none}
+}
+@media (max-width:640px){
+ body{font-size:16.5px}
+ .wrap{padding:0 16px}
+ section{padding:64px 0}
+ .top .wrap{padding-top:12px;padding-bottom:6px}
+ .marca .m{width:50px;height:50px}
+ nav.menu{display:none}
+ .hero{padding:8px 0 44px}
+ .fachada{max-width:320px}
+ .hero h1{margin:14px 0 14px}
+ .hero .lead{font-size:17.5px}
+ .hero .acoes .btn{flex:1 1 100%}
+ .faixa ul{font-size:16px;gap:2px 18px}
+ .faixa li+li::before{display:none}
+ .janela{grid-template-columns:1fr;padding:8px;gap:8px}
+ .vid,.vid.alto{grid-column:auto;min-height:330px}
+ .vid.giz{min-height:0}
+ .saco{margin:0 -4px}
+ .saco-top,.painel{padding-left:18px;padding-right:18px}
+ .abas{margin:18px 18px 0}
+ .duas{grid-template-columns:1fr}
+ .datas{grid-template-columns:1fr}
+ .datas .data:last-child{grid-column:auto}
+ .onde .acoes .btn{flex:1 1 100%}
+ .barra{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(47,47,46,.97);box-shadow:0 -6px 20px rgba(0,0,0,.25)}
+ .barra .btn{min-height:48px;padding:10px 12px;font-size:15px}
+ footer{padding-bottom:110px}
+}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#guardar">Skip to keeping something aside</a>
+
+<div class="lousa" id="topo">
+ <header class="top">
+  <div class="wrap">
+   <a class="marca" href="#topo" aria-label="The Green Door Bakery, back to top"><span class="m"><svg viewBox="0 0 600 600" role="img" aria-label="The Green Door Bakery"><rect width="600" height="600" rx="0" fill="#565656"/><g transform="translate(0 30)"><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M120 60H478V72H120Z M120 72 62 178H536L478 72 M62 178V190H536V178"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M64 190V202Q87.5 220 111 202 Q134.5 220 158 202 Q181.5 220 205 202 Q228.5 220 252 202 Q275.5 220 299 202 Q322.5 220 346 202 Q369.5 220 393 202 Q416.5 220 440 202 Q463.5 220 487 202 Q510.5 220 534 202 V190"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M70 204 92 486 M84 214 102 486 M528 204 506 486 M514 214 496 486"/><rect x="118" y="232" width="76" height="248" fill="#565656"/><rect x="118" y="232" width="76" height="248" fill="#A3CBA7" stroke="#F4F3EE" stroke-width="3"/><path fill="none" stroke="#F4F3EE" stroke-width="2.4000000000000004" stroke-linejoin="round" d="M127 246H151V356H127Z M161 246H185V356H161Z M127 396H151V468H127Z M161 396H185V468H161Z M130 372H150V379H130Z"/><circle cx="179" cy="376" r="4.5" fill="none" stroke="#F4F3EE" stroke-width="2.4000000000000004"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M110 226H202V484"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M208 220H380V408H208Z M216 228H372V398H216Z M202 398H386V410H202Z"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M294 220V250 M262 276C262 254 326 254 326 276Z M286 276A8 8 0 0 0 302 276"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M268 290 254 300 M278 296 270 312 M294 298V316 M310 296 318 312 M320 290 334 300"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M230 372H284 M257 372V388 M242 390H272 M236 372V348H278V372 M244 348V330H270V348 M236 359C248 364 266 364 278 359 M257 330V322"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M326 398C330 368 346 340 360 330C368 336 368 370 356 398Z M344 398C348 372 358 348 372 336C378 344 376 374 368 398 M334 356 348 362 M330 376 344 382 M354 362 368 368"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M204 420H250V432H204Z M210 432V488 M244 432V488 M210 466H244"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M334 420H380V432H334Z M340 432V488 M374 432V488 M340 466H374"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M264 428H322V438H264Z M274 438V488 M312 438V488 M274 470H312"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M388 224H482V486 M396 232H474V486 M396 232V486"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M410 240 470 234V484L410 478Z M420 254 460 250V368L420 370Z M422 410 460 408V456L422 454Z"/><circle cx="417" cy="380" r="3.5" fill="none" stroke="#F4F3EE" stroke-width="2.4000000000000004"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M92 486H506V498H92Z M84 506H514"/><path fill="#F4F3EE" d="M159.8685 93.14V96.215H169.2985V93.14ZM162.9435 86.58V112.0H166.2235V86.58ZM177.2585 80.02H173.9785V112.0H177.2585ZM186.0735 100.52V112.0H189.3535V100.11Q189.3535 97.65 188.554 96.01Q187.7545 94.37 186.299 93.55000000000001Q184.8435 92.73 182.87550000000002 92.73Q180.9075 92.73 179.411 93.755Q177.9145 94.78 177.05349999999999 96.52250000000001Q176.1925 98.265 176.1925 100.52H177.2585Q177.2585 99.167 177.853 98.101Q178.44750000000002 97.035 179.53400000000002 96.42Q180.62050000000002 95.805 182.0555 95.805Q184.0645 95.805 185.06900000000002 96.994Q186.0735 98.18299999999999 186.0735 100.52ZM204.2015 112.41Q207.23550000000003 112.41 209.47000000000003 111.2005Q211.70450000000002 109.991 213.18050000000002 107.613L210.51550000000003 105.932Q209.49050000000003 107.654 208.01450000000003 108.49449999999999Q206.53850000000003 109.335 204.61150000000004 109.335Q202.6845 109.335 201.3315 108.51499999999999Q199.97850000000003 107.695 199.28150000000002 106.137Q198.58450000000002 104.579 198.58450000000002 102.365Q198.62550000000002 100.19200000000001 199.34300000000002 98.69550000000001Q200.06050000000002 97.199 201.39300000000003 96.39949999999999Q202.7255 95.6 204.61150000000004 95.6Q206.21050000000002 95.6 207.39950000000002 96.297Q208.5885 96.994 209.26500000000001 98.22399999999999Q209.94150000000002 99.454 209.94150000000002 101.135Q209.94150000000002 101.422 209.81850000000003 101.85249999999999Q209.6955 102.283 209.57250000000002 102.488L210.88450000000003 100.602H197.35450000000003V103.39H213.46750000000003Q213.46750000000003 103.30799999999999 213.48800000000003 103.00049999999999Q213.50850000000003 102.693 213.50850000000003 102.406Q213.50850000000003 99.413 212.44250000000002 97.24000000000001Q211.37650000000002 95.06700000000001 209.38800000000003 93.89850000000001Q207.39950000000002 92.73 204.61150000000004 92.73Q201.82350000000002 92.73 199.71200000000002 93.96000000000001Q197.6005 95.19 196.43200000000002 97.404Q195.26350000000002 99.618 195.26350000000002 102.57Q195.26350000000002 105.481 196.39100000000002 107.695Q197.51850000000002 109.909 199.548 111.15950000000001Q201.57750000000001 112.41 204.2015 112.41ZM231.8475 113.23Q231.8475 115.649 233.0365 117.5145Q234.22549999999998 119.38 236.337 120.405Q238.4485 121.43 241.19549999999998 121.43Q243.5735 121.43 245.7055 120.32300000000001Q247.8375 119.216 249.1905 117.0225Q250.5435 114.829 250.5435 111.59V93.14H247.2635V111.59Q247.2635 113.968 246.341 115.4645Q245.4185 116.961 244.0245 117.658Q242.63049999999998 118.355 241.19549999999998 118.355Q239.35049999999998 118.355 237.9975 117.6375Q236.6445 116.92 235.9065 115.7515Q235.1685 114.583 235.1685 113.23ZM231.4785 102.57Q231.4785 105.604 232.7495 107.818Q234.0205 110.032 236.15249999999997 111.221Q238.28449999999998 112.41 240.8265 112.41Q243.2045 112.41 244.9675 111.221Q246.7305 110.032 247.735 107.818Q248.7395 105.604 248.7395 102.57Q248.7395 99.495 247.735 97.3015Q246.7305 95.108 244.9675 93.91900000000001Q243.2045 92.73 240.8265 92.73Q238.28449999999998 92.73 236.15249999999997 93.91900000000001Q234.0205 95.108 232.7495 97.3015Q231.4785 99.495 231.4785 102.57ZM234.7995 102.57Q234.7995 100.397 235.68099999999998 98.88Q236.5625 97.363 238.0385 96.584Q239.5145 95.805 241.2365 95.805Q242.3025 95.805 243.36849999999998 96.256Q244.43449999999999 96.707 245.31599999999997 97.568Q246.1975 98.429 246.7305 99.6795Q247.2635 100.93 247.2635 102.57Q247.2635 104.743 246.36149999999998 106.25999999999999Q245.4595 107.777 244.0655 108.556Q242.67149999999998 109.335 241.2365 109.335Q239.5145 109.335 238.0385 108.556Q236.5625 107.777 235.68099999999998 106.25999999999999Q234.7995 104.743 234.7995 102.57ZM261.1685 93.14H257.8885V112.0H261.1685ZM266.8675 96.748 268.6715 94.042Q267.9335 93.263 267.052 92.9965Q266.1705 92.73 265.1455 92.73Q263.8335 92.73 262.5625 93.755Q261.2915 94.78 260.49199999999996 96.52250000000001Q259.6925 98.265 259.6925 100.52H261.1685Q261.1685 99.167 261.435 98.101Q261.7015 97.035 262.3985 96.42Q263.0955 95.805 264.32550000000003 95.805Q265.1455 95.805 265.6785 96.0305Q266.2115 96.256 266.8675 96.748ZM280.6495 112.41Q283.6835 112.41 285.918 111.2005Q288.1525 109.991 289.6285 107.613L286.9635 105.932Q285.9385 107.654 284.4625 108.49449999999999Q282.9865 109.335 281.0595 109.335Q279.1325 109.335 277.7795 108.51499999999999Q276.4265 107.695 275.72950000000003 106.137Q275.0325 104.579 275.0325 102.365Q275.0735 100.19200000000001 275.79100000000005 98.69550000000001Q276.5085 97.199 277.841 96.39949999999999Q279.1735 95.6 281.0595 95.6Q282.6585 95.6 283.84749999999997 96.297Q285.0365 96.994 285.71299999999997 98.22399999999999Q286.3895 99.454 286.3895 101.135Q286.3895 101.422 286.2665 101.85249999999999Q286.1435 102.283 286.02049999999997 102.488L287.3325 100.602H273.8025V103.39H289.9155Q289.9155 103.30799999999999 289.93600000000004 103.00049999999999Q289.9565 102.693 289.9565 102.406Q289.9565 99.413 288.8905 97.24000000000001Q287.8245 95.06700000000001 285.836 93.89850000000001Q283.8475 92.73 281.0595 92.73Q278.2715 92.73 276.15999999999997 93.96000000000001Q274.0485 95.19 272.88 97.404Q271.7115 99.618 271.7115 102.57Q271.7115 105.481 272.839 107.695Q273.9665 109.909 275.996 111.15950000000001Q278.0255 112.41 280.6495 112.41ZM303.1645 112.41Q306.19849999999997 112.41 308.433 111.2005Q310.66749999999996 109.991 312.14349999999996 107.613L309.4785 105.932Q308.45349999999996 107.654 306.97749999999996 108.49449999999999Q305.50149999999996 109.335 303.5745 109.335Q301.6475 109.335 300.29449999999997 108.51499999999999Q298.94149999999996 107.695 298.2445 106.137Q297.5475 104.579 297.5475 102.365Q297.5885 100.19200000000001 298.30600000000004 98.69550000000001Q299.0235 97.199 300.356 96.39949999999999Q301.6885 95.6 303.5745 95.6Q305.1735 95.6 306.36249999999995 96.297Q307.5515 96.994 308.22799999999995 98.22399999999999Q308.9045 99.454 308.9045 101.135Q308.9045 101.422 308.7815 101.85249999999999Q308.6585 102.283 308.53549999999996 102.488L309.84749999999997 100.602H296.3175V103.39H312.4305Q312.4305 103.30799999999999 312.451 103.00049999999999Q312.4715 102.693 312.4715 102.406Q312.4715 99.413 311.40549999999996 97.24000000000001Q310.3395 95.06700000000001 308.351 93.89850000000001Q306.3625 92.73 303.5745 92.73Q300.7865 92.73 298.67499999999995 93.96000000000001Q296.5635 95.19 295.395 97.404Q294.2265 99.618 294.2265 102.57Q294.2265 105.481 295.354 107.695Q296.4815 109.909 298.51099999999997 111.15950000000001Q300.5405 112.41 303.1645 112.41ZM330.4765 100.52V112.0H333.75649999999996V100.11Q333.75649999999996 96.707 332.01399999999995 94.7185Q330.27149999999995 92.73 327.27849999999995 92.73Q325.4335 92.73 324.019 93.55000000000001Q322.6045 94.37 321.6615 96.092V93.14H318.38149999999996V112.0H321.6615V100.52Q321.6615 99.126 322.256 98.06Q322.85049999999995 96.994 323.93699999999995 96.3995Q325.02349999999996 95.805 326.45849999999996 95.805Q328.4265 95.805 329.4515 96.994Q330.4765 98.18299999999999 330.4765 100.52ZM369.1515 80.02V112.0H372.43149999999997V80.02ZM353.3665 102.57Q353.3665 105.604 354.63749999999993 107.818Q355.90849999999995 110.032 358.04049999999995 111.221Q360.17249999999996 112.41 362.7145 112.41Q365.0925 112.41 366.8555 111.221Q368.6185 110.032 369.623 107.818Q370.6275 105.604 370.6275 102.57Q370.6275 99.495 369.623 97.3015Q368.6185 95.108 366.8555 93.91900000000001Q365.0925 92.73 362.7145 92.73Q360.17249999999996 92.73 358.04049999999995 93.91900000000001Q355.90849999999995 95.108 354.63749999999993 97.3015Q353.3665 99.495 353.3665 102.57ZM356.6875 102.57Q356.6875 100.397 357.56899999999996 98.88Q358.4505 97.363 359.9265 96.584Q361.4025 95.805 363.12449999999995 95.805Q364.55949999999996 95.805 365.95349999999996 96.584Q367.34749999999997 97.363 368.2495 98.88Q369.1515 100.397 369.1515 102.57Q369.1515 104.743 368.2495 106.25999999999999Q367.34749999999997 107.777 365.95349999999996 108.556Q364.55949999999996 109.335 363.12449999999995 109.335Q361.4025 109.335 359.9265 108.556Q358.4505 107.777 357.56899999999996 106.25999999999999Q356.6875 104.743 356.6875 102.57ZM378.13649999999996 102.57Q378.13649999999996 105.399 379.42799999999994 107.6335Q380.7194999999999 109.868 382.9335 111.139Q385.1475 112.41 387.89449999999994 112.41Q390.68249999999995 112.41 392.876 111.139Q395.06949999999995 109.868 396.361 107.6335Q397.6525 105.399 397.6525 102.57Q397.6525 99.7 396.361 97.48599999999999Q395.06949999999995 95.27199999999999 392.876 94.001Q390.68249999999995 92.73 387.89449999999994 92.73Q385.1475 92.73 382.9335 94.001Q380.7194999999999 95.27199999999999 379.42799999999994 97.48599999999999Q378.13649999999996 99.7 378.13649999999996 102.57ZM381.4575 102.57Q381.4575 100.602 382.298 99.06450000000001Q383.13849999999996 97.527 384.59399999999994 96.666Q386.04949999999997 95.805 387.89449999999994 95.805Q389.73949999999996 95.805 391.19499999999994 96.666Q392.65049999999997 97.527 393.491 99.06450000000001Q394.33149999999995 100.602 394.33149999999995 102.57Q394.33149999999995 104.538 393.491 106.055Q392.65049999999997 107.572 391.19499999999994 108.45349999999999Q389.73949999999996 109.335 387.89449999999994 109.335Q386.04949999999997 109.335 384.59399999999994 108.45349999999999Q383.13849999999996 107.572 382.298 106.055Q381.4575 104.538 381.4575 102.57ZM401.92249999999996 102.57Q401.92249999999996 105.399 403.21399999999994 107.6335Q404.5054999999999 109.868 406.7194999999999 111.139Q408.9335 112.41 411.68049999999994 112.41Q414.46849999999995 112.41 416.6619999999999 111.139Q418.85549999999995 109.868 420.14699999999993 107.6335Q421.4385 105.399 421.4385 102.57Q421.4385 99.7 420.14699999999993 97.48599999999999Q418.85549999999995 95.27199999999999 416.6619999999999 94.001Q414.46849999999995 92.73 411.68049999999994 92.73Q408.9335 92.73 406.7194999999999 94.001Q404.5054999999999 95.27199999999999 403.21399999999994 97.48599999999999Q401.92249999999996 99.7 401.92249999999996 102.57ZM405.2434999999999 102.57Q405.2434999999999 100.602 406.08399999999995 99.06450000000001Q406.92449999999997 97.527 408.38 96.666Q409.83549999999997 95.805 411.68049999999994 95.805Q413.52549999999997 95.805 414.981 96.666Q416.43649999999997 97.527 417.27699999999993 99.06450000000001Q418.11749999999995 100.602 418.11749999999995 102.57Q418.11749999999995 104.538 417.27699999999993 106.055Q416.43649999999997 107.572 414.981 108.45349999999999Q413.52549999999997 109.335 411.68049999999994 109.335Q409.83549999999997 109.335 408.38 108.45349999999999Q406.92449999999997 107.572 406.08399999999995 106.055Q405.2434999999999 104.538 405.2434999999999 102.57ZM430.6285 93.14H427.34849999999994V112.0H430.6285ZM436.32749999999993 96.748 438.13149999999996 94.042Q437.39349999999996 93.263 436.51199999999994 92.9965Q435.6305 92.73 434.60549999999995 92.73Q433.29349999999994 92.73 432.0224999999999 93.755Q430.75149999999996 94.78 429.952 96.52250000000001Q429.1525 98.265 429.1525 100.52H430.6285Q430.6285 99.167 430.895 98.101Q431.16149999999993 97.035 431.85849999999994 96.42Q432.55549999999994 95.805 433.78549999999996 95.805Q434.60549999999995 95.805 435.13849999999996 96.0305Q435.6715 96.256 436.32749999999993 96.748Z"/><path fill="#F4F3EE" d="M177.35999999999999 141.54H183.914Q187.56799999999998 141.54 190.265 140.49599999999998Q192.962 139.452 194.46999999999997 137.422Q195.97799999999998 135.392 195.97799999999998 132.55Q195.97799999999998 129.07 194.46999999999997 126.83699999999999Q192.962 124.604 190.265 123.50200000000001Q187.56799999999998 122.4 183.914 122.4H173.474V163.0H184.49399999999997Q188.438 163.0 191.541 161.695Q194.64399999999998 160.39 196.47099999999998 157.75099999999998Q198.29799999999997 155.112 198.29799999999997 151.11Q198.29799999999997 148.326 197.25399999999996 146.296Q196.20999999999998 144.266 194.325 142.961Q192.43999999999997 141.656 189.94599999999997 141.018Q187.45199999999997 140.38 184.49399999999997 140.38H177.35999999999999V143.106H184.49399999999997Q186.46599999999998 143.106 188.08999999999997 143.599Q189.71399999999997 144.09199999999998 190.90299999999996 145.07799999999997Q192.09199999999998 146.064 192.72999999999996 147.514Q193.36799999999997 148.964 193.36799999999997 150.82Q193.36799999999997 153.314 192.23699999999997 155.054Q191.10599999999997 156.794 189.10499999999996 157.722Q187.10399999999998 158.65 184.49399999999997 158.65H178.40399999999997V126.75H183.914Q186.98799999999997 126.75 189.01799999999997 128.345Q191.04799999999997 129.94 191.04799999999997 132.84Q191.04799999999997 134.754 190.11999999999998 136.088Q189.19199999999998 137.422 187.56799999999998 138.118Q185.94399999999996 138.814 183.914 138.814H177.35999999999999ZM221.724 150.82H243.18399999999997L241.444 146.18H223.46399999999997ZM232.33799999999997 131.564 239.29799999999997 147.92 239.76199999999997 149.08 245.678 163.0H251.188L232.33799999999997 120.37L213.48799999999997 163.0H218.998L225.02999999999997 148.732L225.49399999999997 147.688ZM268.11799999999994 122.4V163.0H273.04799999999994V122.4ZM288.99799999999993 122.4 271.53999999999996 141.54 289.86799999999994 163.0H295.95799999999997L277.51399999999995 141.424L295.08799999999997 122.4ZM315.6139999999999 163.0H336.0879999999999V158.36H315.6139999999999ZM315.6139999999999 127.03999999999999H336.0879999999999V122.4H315.6139999999999ZM315.6139999999999 143.28H334.92799999999994V138.64H315.6139999999999ZM312.8879999999999 122.4V163.0H317.8179999999999V122.4ZM364.0379999999999 142.99 377.9579999999999 163.0H384.0479999999999L369.5479999999999 142.99ZM356.7879999999999 122.4V163.0H361.7179999999999V122.4ZM359.5139999999999 126.75H367.80799999999994Q370.4179999999999 126.75 372.41899999999987 127.678Q374.4199999999999 128.606 375.55099999999993 130.346Q376.6819999999999 132.086 376.6819999999999 134.57999999999998Q376.6819999999999 137.074 375.55099999999993 138.81400000000002Q374.4199999999999 140.554 372.41899999999987 141.482Q370.4179999999999 142.41 367.80799999999994 142.41H359.5139999999999V146.76H367.80799999999994Q371.7519999999999 146.76 374.8549999999999 145.281Q377.9579999999999 143.802 379.7849999999999 141.047Q381.6119999999999 138.292 381.6119999999999 134.57999999999998Q381.6119999999999 130.81 379.7849999999999 128.084Q377.9579999999999 125.358 374.8549999999999 123.879Q371.7519999999999 122.4 367.80799999999994 122.4H359.5139999999999ZM423.36599999999993 122.4 412.86799999999994 141.192 402.42799999999994 122.4H396.91799999999995L410.4319999999999 145.542V163.0H415.3619999999999V145.484L428.8759999999999 122.4Z"/></g></svg></span><span><b>The Green Door Bakery</b>Stoneybatter, Dublin 7</span></a>
+   <nav class="menu" aria-label="Sections">
+    <a href="#counter">The counter</a><a href="#historia">Since 2012</a><a href="#onde">Find us</a>
+    <a class="btn btn-porta" href="#guardar">Keep one for me</a>
+   </nav>
+  </div>
+ </header>
+
+ <div class="hero">
+  <div class="wrap">
+   <div>
+    <span class="estado" aria-live="polite"><i></i><span data-estado>Mon to Sat 7am to 5pm, Sun 9am to 3pm</span></span>
+    <h1>Bread, cakes and pastries behind the <em>green door</em> on Manor Street.</h1>
+    <p class="lead">A neighbourhood bakery in Stoneybatter since 2012, with sambos for lunch and Badger &amp; Dodo coffee. Calling in later? Ask the bakery to keep something for you.</p>
+    <div class="acoes">
+     <a class="btn btn-porta" href="#guardar" data-track="hero_guardar">Keep one for me</a>
+     <a class="btn btn-linha" href="#onde">Opening hours</a>
+    </div>
+   </div>
+   <div class="fachada">
+    <svg class="gd" viewBox="20 40 560 490" role="img" aria-label="Drawing of the shopfront from the bakery's logo. The green door opens while the bakery is open."><defs><linearGradient id="gdLuz" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6D58E" stop-opacity=".75"/><stop offset="1" stop-color="#F6D58E" stop-opacity=".18"/></linearGradient></defs><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M120 60H478V72H120Z M120 72 62 178H536L478 72 M62 178V190H536V178"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M64 190V202Q87.5 220 111 202 Q134.5 220 158 202 Q181.5 220 205 202 Q228.5 220 252 202 Q275.5 220 299 202 Q322.5 220 346 202 Q369.5 220 393 202 Q416.5 220 440 202 Q463.5 220 487 202 Q510.5 220 534 202 V190"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M70 204 92 486 M84 214 102 486 M528 204 506 486 M514 214 496 486"/><rect class="gd-interior" x="118" y="232" width="76" height="248" fill="#565656"/><rect class="gd-luz" x="118" y="232" width="76" height="248" fill="url(#gdLuz)"/><g class="gd-porta"><rect x="118" y="232" width="76" height="248" fill="#A3CBA7" stroke="#F4F3EE" stroke-width="3"/><path fill="none" stroke="#F4F3EE" stroke-width="2.4000000000000004" stroke-linejoin="round" d="M127 246H151V356H127Z M161 246H185V356H161Z M127 396H151V468H127Z M161 396H185V468H161Z M130 372H150V379H130Z"/><circle cx="179" cy="376" r="4.5" fill="none" stroke="#F4F3EE" stroke-width="2.4000000000000004"/></g><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M110 226H202V484"/><rect class="gd-vitrine" x="216" y="228" width="156" height="170" fill="#F6D58E"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M208 220H380V408H208Z M216 228H372V398H216Z M202 398H386V410H202Z"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M294 220V250 M262 276C262 254 326 254 326 276Z M286 276A8 8 0 0 0 302 276"/><g class="gd-raios"><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M268 290 254 300 M278 296 270 312 M294 298V316 M310 296 318 312 M320 290 334 300"/></g><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M230 372H284 M257 372V388 M242 390H272 M236 372V348H278V372 M244 348V330H270V348 M236 359C248 364 266 364 278 359 M257 330V322"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M326 398C330 368 346 340 360 330C368 336 368 370 356 398Z M344 398C348 372 358 348 372 336C378 344 376 374 368 398 M334 356 348 362 M330 376 344 382 M354 362 368 368"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M204 420H250V432H204Z M210 432V488 M244 432V488 M210 466H244"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M334 420H380V432H334Z M340 432V488 M374 432V488 M340 466H374"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M264 428H322V438H264Z M274 438V488 M312 438V488 M274 470H312"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M388 224H482V486 M396 232H474V486 M396 232V486"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M410 240 470 234V484L410 478Z M420 254 460 250V368L420 370Z M422 410 460 408V456L422 454Z"/><circle cx="417" cy="380" r="3.5" fill="none" stroke="#F4F3EE" stroke-width="2.4000000000000004"/><path fill="none" stroke="#F4F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M92 486H506V498H92Z M84 506H514"/><path fill="#F4F3EE" d="M159.8685 93.14V96.215H169.2985V93.14ZM162.9435 86.58V112.0H166.2235V86.58ZM177.2585 80.02H173.9785V112.0H177.2585ZM186.0735 100.52V112.0H189.3535V100.11Q189.3535 97.65 188.554 96.01Q187.7545 94.37 186.299 93.55000000000001Q184.8435 92.73 182.87550000000002 92.73Q180.9075 92.73 179.411 93.755Q177.9145 94.78 177.05349999999999 96.52250000000001Q176.1925 98.265 176.1925 100.52H177.2585Q177.2585 99.167 177.853 98.101Q178.44750000000002 97.035 179.53400000000002 96.42Q180.62050000000002 95.805 182.0555 95.805Q184.0645 95.805 185.06900000000002 96.994Q186.0735 98.18299999999999 186.0735 100.52ZM204.2015 112.41Q207.23550000000003 112.41 209.47000000000003 111.2005Q211.70450000000002 109.991 213.18050000000002 107.613L210.51550000000003 105.932Q209.49050000000003 107.654 208.01450000000003 108.49449999999999Q206.53850000000003 109.335 204.61150000000004 109.335Q202.6845 109.335 201.3315 108.51499999999999Q199.97850000000003 107.695 199.28150000000002 106.137Q198.58450000000002 104.579 198.58450000000002 102.365Q198.62550000000002 100.19200000000001 199.34300000000002 98.69550000000001Q200.06050000000002 97.199 201.39300000000003 96.39949999999999Q202.7255 95.6 204.61150000000004 95.6Q206.21050000000002 95.6 207.39950000000002 96.297Q208.5885 96.994 209.26500000000001 98.22399999999999Q209.94150000000002 99.454 209.94150000000002 101.135Q209.94150000000002 101.422 209.81850000000003 101.85249999999999Q209.6955 102.283 209.57250000000002 102.488L210.88450000000003 100.602H197.35450000000003V103.39H213.46750000000003Q213.46750000000003 103.30799999999999 213.48800000000003 103.00049999999999Q213.50850000000003 102.693 213.50850000000003 102.406Q213.50850000000003 99.413 212.44250000000002 97.24000000000001Q211.37650000000002 95.06700000000001 209.38800000000003 93.89850000000001Q207.39950000000002 92.73 204.61150000000004 92.73Q201.82350000000002 92.73 199.71200000000002 93.96000000000001Q197.6005 95.19 196.43200000000002 97.404Q195.26350000000002 99.618 195.26350000000002 102.57Q195.26350000000002 105.481 196.39100000000002 107.695Q197.51850000000002 109.909 199.548 111.15950000000001Q201.57750000000001 112.41 204.2015 112.41ZM231.8475 113.23Q231.8475 115.649 233.0365 117.5145Q234.22549999999998 119.38 236.337 120.405Q238.4485 121.43 241.19549999999998 121.43Q243.5735 121.43 245.7055 120.32300000000001Q247.8375 119.216 249.1905 117.0225Q250.5435 114.829 250.5435 111.59V93.14H247.2635V111.59Q247.2635 113.968 246.341 115.4645Q245.4185 116.961 244.0245 117.658Q242.63049999999998 118.355 241.19549999999998 118.355Q239.35049999999998 118.355 237.9975 117.6375Q236.6445 116.92 235.9065 115.7515Q235.1685 114.583 235.1685 113.23ZM231.4785 102.57Q231.4785 105.604 232.7495 107.818Q234.0205 110.032 236.15249999999997 111.221Q238.28449999999998 112.41 240.8265 112.41Q243.2045 112.41 244.9675 111.221Q246.7305 110.032 247.735 107.818Q248.7395 105.604 248.7395 102.57Q248.7395 99.495 247.735 97.3015Q246.7305 95.108 244.9675 93.91900000000001Q243.2045 92.73 240.8265 92.73Q238.28449999999998 92.73 236.15249999999997 93.91900000000001Q234.0205 95.108 232.7495 97.3015Q231.4785 99.495 231.4785 102.57ZM234.7995 102.57Q234.7995 100.397 235.68099999999998 98.88Q236.5625 97.363 238.0385 96.584Q239.5145 95.805 241.2365 95.805Q242.3025 95.805 243.36849999999998 96.256Q244.43449999999999 96.707 245.31599999999997 97.568Q246.1975 98.429 246.7305 99.6795Q247.2635 100.93 247.2635 102.57Q247.2635 104.743 246.36149999999998 106.25999999999999Q245.4595 107.777 244.0655 108.556Q242.67149999999998 109.335 241.2365 109.335Q239.5145 109.335 238.0385 108.556Q236.5625 107.777 235.68099999999998 106.25999999999999Q234.7995 104.743 234.7995 102.57ZM261.1685 93.14H257.8885V112.0H261.1685ZM266.8675 96.748 268.6715 94.042Q267.9335 93.263 267.052 92.9965Q266.1705 92.73 265.1455 92.73Q263.8335 92.73 262.5625 93.755Q261.2915 94.78 260.49199999999996 96.52250000000001Q259.6925 98.265 259.6925 100.52H261.1685Q261.1685 99.167 261.435 98.101Q261.7015 97.035 262.3985 96.42Q263.0955 95.805 264.32550000000003 95.805Q265.1455 95.805 265.6785 96.0305Q266.2115 96.256 266.8675 96.748ZM280.6495 112.41Q283.6835 112.41 285.918 111.2005Q288.1525 109.991 289.6285 107.613L286.9635 105.932Q285.9385 107.654 284.4625 108.49449999999999Q282.9865 109.335 281.0595 109.335Q279.1325 109.335 277.7795 108.51499999999999Q276.4265 107.695 275.72950000000003 106.137Q275.0325 104.579 275.0325 102.365Q275.0735 100.19200000000001 275.79100000000005 98.69550000000001Q276.5085 97.199 277.841 96.39949999999999Q279.1735 95.6 281.0595 95.6Q282.6585 95.6 283.84749999999997 96.297Q285.0365 96.994 285.71299999999997 98.22399999999999Q286.3895 99.454 286.3895 101.135Q286.3895 101.422 286.2665 101.85249999999999Q286.1435 102.283 286.02049999999997 102.488L287.3325 100.602H273.8025V103.39H289.9155Q289.9155 103.30799999999999 289.93600000000004 103.00049999999999Q289.9565 102.693 289.9565 102.406Q289.9565 99.413 288.8905 97.24000000000001Q287.8245 95.06700000000001 285.836 93.89850000000001Q283.8475 92.73 281.0595 92.73Q278.2715 92.73 276.15999999999997 93.96000000000001Q274.0485 95.19 272.88 97.404Q271.7115 99.618 271.7115 102.57Q271.7115 105.481 272.839 107.695Q273.9665 109.909 275.996 111.15950000000001Q278.0255 112.41 280.6495 112.41ZM303.1645 112.41Q306.19849999999997 112.41 308.433 111.2005Q310.66749999999996 109.991 312.14349999999996 107.613L309.4785 105.932Q308.45349999999996 107.654 306.97749999999996 108.49449999999999Q305.50149999999996 109.335 303.5745 109.335Q301.6475 109.335 300.29449999999997 108.51499999999999Q298.94149999999996 107.695 298.2445 106.137Q297.5475 104.579 297.5475 102.365Q297.5885 100.19200000000001 298.30600000000004 98.69550000000001Q299.0235 97.199 300.356 96.39949999999999Q301.6885 95.6 303.5745 95.6Q305.1735 95.6 306.36249999999995 96.297Q307.5515 96.994 308.22799999999995 98.22399999999999Q308.9045 99.454 308.9045 101.135Q308.9045 101.422 308.7815 101.85249999999999Q308.6585 102.283 308.53549999999996 102.488L309.84749999999997 100.602H296.3175V103.39H312.4305Q312.4305 103.30799999999999 312.451 103.00049999999999Q312.4715 102.693 312.4715 102.406Q312.4715 99.413 311.40549999999996 97.24000000000001Q310.3395 95.06700000000001 308.351 93.89850000000001Q306.3625 92.73 303.5745 92.73Q300.7865 92.73 298.67499999999995 93.96000000000001Q296.5635 95.19 295.395 97.404Q294.2265 99.618 294.2265 102.57Q294.2265 105.481 295.354 107.695Q296.4815 109.909 298.51099999999997 111.15950000000001Q300.5405 112.41 303.1645 112.41ZM330.4765 100.52V112.0H333.75649999999996V100.11Q333.75649999999996 96.707 332.01399999999995 94.7185Q330.27149999999995 92.73 327.27849999999995 92.73Q325.4335 92.73 324.019 93.55000000000001Q322.6045 94.37 321.6615 96.092V93.14H318.38149999999996V112.0H321.6615V100.52Q321.6615 99.126 322.256 98.06Q322.85049999999995 96.994 323.93699999999995 96.3995Q325.02349999999996 95.805 326.45849999999996 95.805Q328.4265 95.805 329.4515 96.994Q330.4765 98.18299999999999 330.4765 100.52ZM369.1515 80.02V112.0H372.43149999999997V80.02ZM353.3665 102.57Q353.3665 105.604 354.63749999999993 107.818Q355.90849999999995 110.032 358.04049999999995 111.221Q360.17249999999996 112.41 362.7145 112.41Q365.0925 112.41 366.8555 111.221Q368.6185 110.032 369.623 107.818Q370.6275 105.604 370.6275 102.57Q370.6275 99.495 369.623 97.3015Q368.6185 95.108 366.8555 93.91900000000001Q365.0925 92.73 362.7145 92.73Q360.17249999999996 92.73 358.04049999999995 93.91900000000001Q355.90849999999995 95.108 354.63749999999993 97.3015Q353.3665 99.495 353.3665 102.57ZM356.6875 102.57Q356.6875 100.397 357.56899999999996 98.88Q358.4505 97.363 359.9265 96.584Q361.4025 95.805 363.12449999999995 95.805Q364.55949999999996 95.805 365.95349999999996 96.584Q367.34749999999997 97.363 368.2495 98.88Q369.1515 100.397 369.1515 102.57Q369.1515 104.743 368.2495 106.25999999999999Q367.34749999999997 107.777 365.95349999999996 108.556Q364.55949999999996 109.335 363.12449999999995 109.335Q361.4025 109.335 359.9265 108.556Q358.4505 107.777 357.56899999999996 106.25999999999999Q356.6875 104.743 356.6875 102.57ZM378.13649999999996 102.57Q378.13649999999996 105.399 379.42799999999994 107.6335Q380.7194999999999 109.868 382.9335 111.139Q385.1475 112.41 387.89449999999994 112.41Q390.68249999999995 112.41 392.876 111.139Q395.06949999999995 109.868 396.361 107.6335Q397.6525 105.399 397.6525 102.57Q397.6525 99.7 396.361 97.48599999999999Q395.06949999999995 95.27199999999999 392.876 94.001Q390.68249999999995 92.73 387.89449999999994 92.73Q385.1475 92.73 382.9335 94.001Q380.7194999999999 95.27199999999999 379.42799999999994 97.48599999999999Q378.13649999999996 99.7 378.13649999999996 102.57ZM381.4575 102.57Q381.4575 100.602 382.298 99.06450000000001Q383.13849999999996 97.527 384.59399999999994 96.666Q386.04949999999997 95.805 387.89449999999994 95.805Q389.73949999999996 95.805 391.19499999999994 96.666Q392.65049999999997 97.527 393.491 99.06450000000001Q394.33149999999995 100.602 394.33149999999995 102.57Q394.33149999999995 104.538 393.491 106.055Q392.65049999999997 107.572 391.19499999999994 108.45349999999999Q389.73949999999996 109.335 387.89449999999994 109.335Q386.04949999999997 109.335 384.59399999999994 108.45349999999999Q383.13849999999996 107.572 382.298 106.055Q381.4575 104.538 381.4575 102.57ZM401.92249999999996 102.57Q401.92249999999996 105.399 403.21399999999994 107.6335Q404.5054999999999 109.868 406.7194999999999 111.139Q408.9335 112.41 411.68049999999994 112.41Q414.46849999999995 112.41 416.6619999999999 111.139Q418.85549999999995 109.868 420.14699999999993 107.6335Q421.4385 105.399 421.4385 102.57Q421.4385 99.7 420.14699999999993 97.48599999999999Q418.85549999999995 95.27199999999999 416.6619999999999 94.001Q414.46849999999995 92.73 411.68049999999994 92.73Q408.9335 92.73 406.7194999999999 94.001Q404.5054999999999 95.27199999999999 403.21399999999994 97.48599999999999Q401.92249999999996 99.7 401.92249999999996 102.57ZM405.2434999999999 102.57Q405.2434999999999 100.602 406.08399999999995 99.06450000000001Q406.92449999999997 97.527 408.38 96.666Q409.83549999999997 95.805 411.68049999999994 95.805Q413.52549999999997 95.805 414.981 96.666Q416.43649999999997 97.527 417.27699999999993 99.06450000000001Q418.11749999999995 100.602 418.11749999999995 102.57Q418.11749999999995 104.538 417.27699999999993 106.055Q416.43649999999997 107.572 414.981 108.45349999999999Q413.52549999999997 109.335 411.68049999999994 109.335Q409.83549999999997 109.335 408.38 108.45349999999999Q406.92449999999997 107.572 406.08399999999995 106.055Q405.2434999999999 104.538 405.2434999999999 102.57ZM430.6285 93.14H427.34849999999994V112.0H430.6285ZM436.32749999999993 96.748 438.13149999999996 94.042Q437.39349999999996 93.263 436.51199999999994 92.9965Q435.6305 92.73 434.60549999999995 92.73Q433.29349999999994 92.73 432.0224999999999 93.755Q430.75149999999996 94.78 429.952 96.52250000000001Q429.1525 98.265 429.1525 100.52H430.6285Q430.6285 99.167 430.895 98.101Q431.16149999999993 97.035 431.85849999999994 96.42Q432.55549999999994 95.805 433.78549999999996 95.805Q434.60549999999995 95.805 435.13849999999996 96.0305Q435.6715 96.256 436.32749999999993 96.748Z"/><path fill="#F4F3EE" d="M177.35999999999999 141.54H183.914Q187.56799999999998 141.54 190.265 140.49599999999998Q192.962 139.452 194.46999999999997 137.422Q195.97799999999998 135.392 195.97799999999998 132.55Q195.97799999999998 129.07 194.46999999999997 126.83699999999999Q192.962 124.604 190.265 123.50200000000001Q187.56799999999998 122.4 183.914 122.4H173.474V163.0H184.49399999999997Q188.438 163.0 191.541 161.695Q194.64399999999998 160.39 196.47099999999998 157.75099999999998Q198.29799999999997 155.112 198.29799999999997 151.11Q198.29799999999997 148.326 197.25399999999996 146.296Q196.20999999999998 144.266 194.325 142.961Q192.43999999999997 141.656 189.94599999999997 141.018Q187.45199999999997 140.38 184.49399999999997 140.38H177.35999999999999V143.106H184.49399999999997Q186.46599999999998 143.106 188.08999999999997 143.599Q189.71399999999997 144.09199999999998 190.90299999999996 145.07799999999997Q192.09199999999998 146.064 192.72999999999996 147.514Q193.36799999999997 148.964 193.36799999999997 150.82Q193.36799999999997 153.314 192.23699999999997 155.054Q191.10599999999997 156.794 189.10499999999996 157.722Q187.10399999999998 158.65 184.49399999999997 158.65H178.40399999999997V126.75H183.914Q186.98799999999997 126.75 189.01799999999997 128.345Q191.04799999999997 129.94 191.04799999999997 132.84Q191.04799999999997 134.754 190.11999999999998 136.088Q189.19199999999998 137.422 187.56799999999998 138.118Q185.94399999999996 138.814 183.914 138.814H177.35999999999999ZM221.724 150.82H243.18399999999997L241.444 146.18H223.46399999999997ZM232.33799999999997 131.564 239.29799999999997 147.92 239.76199999999997 149.08 245.678 163.0H251.188L232.33799999999997 120.37L213.48799999999997 163.0H218.998L225.02999999999997 148.732L225.49399999999997 147.688ZM268.11799999999994 122.4V163.0H273.04799999999994V122.4ZM288.99799999999993 122.4 271.53999999999996 141.54 289.86799999999994 163.0H295.95799999999997L277.51399999999995 141.424L295.08799999999997 122.4ZM315.6139999999999 163.0H336.0879999999999V158.36H315.6139999999999ZM315.6139999999999 127.03999999999999H336.0879999999999V122.4H315.6139999999999ZM315.6139999999999 143.28H334.92799999999994V138.64H315.6139999999999ZM312.8879999999999 122.4V163.0H317.8179999999999V122.4ZM364.0379999999999 142.99 377.9579999999999 163.0H384.0479999999999L369.5479999999999 142.99ZM356.7879999999999 122.4V163.0H361.7179999999999V122.4ZM359.5139999999999 126.75H367.80799999999994Q370.4179999999999 126.75 372.41899999999987 127.678Q374.4199999999999 128.606 375.55099999999993 130.346Q376.6819999999999 132.086 376.6819999999999 134.57999999999998Q376.6819999999999 137.074 375.55099999999993 138.81400000000002Q374.4199999999999 140.554 372.41899999999987 141.482Q370.4179999999999 142.41 367.80799999999994 142.41H359.5139999999999V146.76H367.80799999999994Q371.7519999999999 146.76 374.8549999999999 145.281Q377.9579999999999 143.802 379.7849999999999 141.047Q381.6119999999999 138.292 381.6119999999999 134.57999999999998Q381.6119999999999 130.81 379.7849999999999 128.084Q377.9579999999999 125.358 374.8549999999999 123.879Q371.7519999999999 122.4 367.80799999999994 122.4H359.5139999999999ZM423.36599999999993 122.4 412.86799999999994 141.192 402.42799999999994 122.4H396.91799999999995L410.4319999999999 145.542V163.0H415.3619999999999V145.484L428.8759999999999 122.4Z"/></svg>
+    <p class="placa"><span data-placa>The green door, 91 Manor Street</span><small data-placa2>The door opens when the bakery does</small></p>
+   </div>
+  </div>
+ </div>
+ <div class="faixa"><ul aria-label="What the bakery sells"><li>Breads</li><li>Cakes</li><li>Pastries</li><li>Sambos</li><li>Badger &amp; Dodo coffee</li></ul></div>
+</div>
+
+<main id="conteudo">
+<section id="counter" class="claro">
+ <div class="wrap">
+  <div class="cab">
+   <span class="k">Through the window</span>
+   <h2>On the counter</h2>
+   <p>What you'll find inside changes through the day. If you're after something in particular, ask the bakery to keep one for you.</p>
+  </div>
+  <div class="janela">
+   <article class="vid alto">
+    <img src="img/bread.jpg" width="720" height="959" alt="Round scored loaves in a wire basket on the bakery's marble counter" loading="lazy">
+    <div class="et"><h3>Bread</h3><p>Loaves, rolls and buns, sourdough included.</p><button class="btn mais" type="button" data-add="loaf">Keep a loaf for me</button></div>
+   </article>
+   <article class="vid">
+    <img src="img/swirl.jpg" width="720" height="945" alt="A cinnamon swirl pastry with white icing" loading="lazy">
+    <div class="et"><h3>Pastries</h3><p>Iced cinnamon swirls, croissants and slices.</p><button class="btn mais" type="button" data-add="swirl">Keep a swirl for me</button></div>
+   </article>
+   <article class="vid">
+    <img src="img/tarts.jpg" width="720" height="1028" alt="Fruit tarts with strawberries, blueberries, kiwi and peach on a wooden board" loading="lazy" style="object-position:50% 40%">
+    <div class="et"><h3>Cakes and tarts</h3><p>Fruit tarts, and chocolate, carrot and apple cakes.</p><button class="btn mais" type="button" data-add="tart">Keep a tart for me</button></div>
+   </article>
+   <article class="vid">
+    <img src="img/coffee.jpg" width="720" height="1023" alt="A Badger and Dodo takeaway coffee held up under the bakery's hanging sign" loading="lazy" style="object-position:50% 30%">
+    <div class="et"><h3>Coffee</h3><p>Pouring Badger &amp; Dodo hand-roasted coffee.</p></div>
+   </article>
+   <article class="vid giz">
+    <span class="k" style="color:var(--porta)">Lunch</span>
+    <h3>Sambos</h3>
+    <span class="tr" aria-hidden="true"></span>
+    <p>For lunch, or for the walk to work. Ask what's in today, or add one to your note below.</p>
+   </article>
+  </div>
+  <p class="nota-janela">Photos from the bakery's Instagram, @thegreendoorbakery.</p>
+ </div>
+</section>
+
+<section id="guardar" class="lousa separar" aria-labelledby="t-guardar">
+ <div class="wrap">
+  <div class="cab" style="margin-bottom:0;position:relative;z-index:1">
+   <span class="k">Keep one for me</span>
+   <h2 id="t-guardar">Tell us what to keep, and when you'll call in.</h2>
+   <p>Fill in the bag and it goes to the bakery's WhatsApp as a message. Nothing is set until the bakery replies.</p>
+   <ol class="passos">
+    <li><span><b>Pick from the counter</b>Or write it in your own words.</span></li>
+    <li><span><b>Choose when you'll call in</b>Only times when the door is open.</span></li>
+    <li><span><b>Send it on WhatsApp</b>The bakery replies to confirm.</span></li>
+   </ol>
+   <p class="aviso-feriado">Asking about a cake for a birthday or a do? Use the second tab. Christmas and bank holiday hours go up on <a href="https://www.instagram.com/thegreendoorbakery/" target="_blank" rel="noopener">Instagram</a> first.</p>
+  </div>
+
+  <div class="saco claro" style="position:relative;z-index:1">
+   <div class="saco-top"><span class="m"><img src="logo.svg" width="52" height="52" alt=""></span><p>A note for the green door<small>91 Manor Street, Stoneybatter</small></p></div>
+   <div class="abas" role="tablist" aria-label="What would you like?">
+    <button type="button" role="tab" id="aba-g" aria-controls="p-g" aria-selected="true">Keep something</button>
+    <button type="button" role="tab" id="aba-b" aria-controls="p-b" aria-selected="false" tabindex="-1">Ask about a cake</button>
+   </div>
+
+   <div class="painel" id="p-g" role="tabpanel" aria-labelledby="aba-g">
+    <fieldset>
+     <legend>From the counter <small>(a few favourites)</small></legend>
+     <ul class="itens" id="itens"></ul>
+    </fieldset>
+    <div style="margin-top:18px">
+     <label class="rot" for="extra">Anything else? <small>(optional)</small></label>
+     <textarea id="extra" maxlength="300" placeholder="For example: two sambos for lunch"></textarea>
+    </div>
+    <fieldset>
+     <legend>When will you call in?</legend>
+     <div class="duas">
+      <div><label class="rot" for="dia" style="font-weight:500">Day</label><select id="dia"></select></div>
+      <div><label class="rot" for="hora" style="font-weight:500">Around</label><select id="hora"></select></div>
+     </div>
+    </fieldset>
+    <div style="margin-top:18px">
+     <label class="rot" for="nome-g">Your name</label>
+     <input type="text" id="nome-g" autocomplete="given-name" maxlength="60" placeholder="So they know who it's for">
+    </div>
+   </div>
+
+   <div class="painel" id="p-b" role="tabpanel" aria-labelledby="aba-b" hidden>
+    <fieldset>
+     <legend>What's it for?</legend>
+     <div class="chips" id="ocasiao">
+      <label><input type="radio" name="oc" value="a birthday"><span>Birthday</span></label>
+      <label><input type="radio" name="oc" value="an anniversary"><span>Anniversary</span></label>
+      <label><input type="radio" name="oc" value="a do at work"><span>A do at work</span></label>
+      <label><input type="radio" name="oc" value="a family get-together"><span>Family get-together</span></label>
+      <label><input type="radio" name="oc" value="no reason, just because"><span>Just because</span></label>
+     </div>
+    </fieldset>
+    <fieldset>
+     <legend>Roughly how many people?</legend>
+     <div class="chips" id="pessoas">
+      <label><input type="radio" name="pp" value="up to 6"><span>Up to 6</span></label>
+      <label><input type="radio" name="pp" value="8 to 12"><span>8 to 12</span></label>
+      <label><input type="radio" name="pp" value="15 to 20"><span>15 to 20</span></label>
+      <label><input type="radio" name="pp" value="more than 20"><span>More than 20</span></label>
+     </div>
+    </fieldset>
+    <div class="duas" style="margin-top:22px">
+     <div><label class="rot" for="data-b">The day you need it</label><input type="date" id="data-b"></div>
+     <div><label class="rot" for="nome-b">Your name</label><input type="text" id="nome-b" autocomplete="given-name" maxlength="60"></div>
+    </div>
+    <div style="margin-top:18px">
+     <label class="rot" for="ideia">Any ideas? <small>(optional)</small></label>
+     <textarea id="ideia" maxlength="300" placeholder="Flavour, size, a name or message on top"></textarea>
+    </div>
+   </div>
+
+   <div class="painel">
+    <div class="recibo" aria-live="polite"><span class="k">Your message</span><pre id="msg"></pre></div>
+    <a class="btn btn-escuro enviar" id="enviar" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.1-.3.3-.1.6.7 1.1 1.5 1.8 2.6 2.4.3.1.5.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.3.1.8-.1 1.4z"/></svg><span>Send to the bakery on WhatsApp</span></a>
+    <p class="falta" id="falta" hidden></p>
+    <p class="prev" id="wn" hidden></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="historia" class="historia claro">
+ <div class="wrap">
+  <div class="txt">
+   <div class="ano" aria-hidden="true">2012</div>
+   <span class="k" style="color:var(--verde)">Manor Street, Stoneybatter</span>
+   <h2>Cakes first, then bread, then the coffee people kept asking for.</h2>
+   <p>Before the shop, Philip Dempsey supplied cakes to restaurants and hotels through his wholesale business, Death by Chocolate. In 2012 he opened on Manor Street, and bread went on the shelves beside the cakes from the start.</p>
+   <p>The coffee came later, because customers kept asking for it. These days it's Badger &amp; Dodo in the cup, and Philip has said he knows most of his regulars by name.</p>
+  </div>
+  <div class="provas">
+   <div class="prova g">
+    <span class="n">4.6</span>
+    <div><div class="estrelas" aria-label="4.6 out of 5 stars on Google"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg></div><p>Rating on Google</p></div>
+   </div>
+   <figure class="prova" style="margin:0">
+    <blockquote>"The Green Door Bakery is a dream for those with a sweet tooth."</blockquote>
+    <cite>Hot Press, <a href="https://www.hotpress.com/culture/your-guide-to-stoneybatter-smithfield-the-green-door-bakery-22524260" target="_blank" rel="noopener">guide to Stoneybatter</a></cite>
+   </figure>
+   <figure class="prova" style="margin:0">
+    <blockquote>"Named after the green door that's next to their display window."</blockquote>
+    <cite>The Irish Road Trip, <a href="https://www.theirishroadtrip.com/best-bakery-in-dublin/" target="_blank" rel="noopener">best bakeries in Dublin</a></cite>
+   </figure>
+  </div>
+ </div>
+</section>
+
+<section class="ano-sec claro" aria-labelledby="t-ano">
+ <div class="wrap">
+  <div class="cab">
+   <span class="k">Round the year</span>
+   <h2 id="t-ano">Holidays at the green door</h2>
+   <p>The bakery posts its holiday hours ahead of time. A few from the past year:</p>
+  </div>
+  <div class="datas">
+   <article class="data">
+    <span class="mes">March</span>
+    <h3>St Patrick's Day</h3>
+    <p>Open 9 to 3 on the day, <q>wishing our customers a very Happy St. Patrick's Day!</q></p>
+    <div class="cartaz" aria-hidden="true"><div><b>Happy St Patrick's Day</b><span>OPEN 9:00 TO 3:00</span></div></div>
+   </article>
+   <article class="data">
+    <span class="mes">Easter</span>
+    <h3>Hot cross buns</h3>
+    <p>Hot cross buns on the counter, with Easter Sunday and bank holiday Monday hours posted ahead.</p>
+    <div class="cartaz" aria-hidden="true"><div><b>Easter hours go up on Instagram</b><span>@thegreendoorbakery</span></div></div>
+   </article>
+   <article class="data">
+    <span class="mes">December</span>
+    <h3>Christmas</h3>
+    <p>Lights on the coffee shelf and Christmas hours posted each year. Last year the door was open up to Christmas Eve and shut for Christmas Day and St Stephen's Day.</p>
+    <img src="img/shelf.jpg" width="720" height="650" alt="Bags of Badger and Dodo coffee on the bakery's shelf, with fairy lights, holly and a Green Door tote bag" loading="lazy" style="object-position:50% 30%">
+   </article>
+  </div>
+  <p class="rodape-sec">For this year's Christmas hours, keep an eye on <a href="https://www.instagram.com/thegreendoorbakery/" target="_blank" rel="noopener">@thegreendoorbakery</a>.</p>
+ </div>
+</section>
+
+<section id="onde" class="lousa onde" aria-labelledby="t-onde">
+ <div class="wrap">
+  <div style="position:relative;z-index:1">
+   <span class="k" style="color:var(--porta)">Find us</span>
+   <h2 id="t-onde" style="font-size:clamp(32px,4.2vw,48px);margin:10px 0 18px;color:#fff">Look for the green door.</h2>
+   <address>91 Manor Street, Stoneybatter<br>Dublin 7</address>
+   <p class="eir">Eircode D07 RK80</p>
+   <div class="acoes">
+    <a class="btn btn-porta" href="https://www.google.com/maps/search/?api=1&amp;query=Green+Door+Bakery+91+Manor+St+Stoneybatter+Dublin+7" target="_blank" rel="noopener" data-track="mapa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Directions</a>
+    <a class="btn btn-linha" href="tel:+353894749792" data-track="ligar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>089 474 9792</a>
+   </div>
+   <div class="redes">
+    <a href="https://www.instagram.com/thegreendoorbakery/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg>@thegreendoorbakery</a>
+    <a href="https://www.facebook.com/The-Green-Door-Bakery-744301338928173/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4A20 20 0 0 0 14.3 4c-2.2 0-3.8 1.4-3.8 3.9v2.6H8v3h2.5V21z"/></svg>Facebook</a>
+   </div>
+  </div>
+  <div class="horas" style="position:relative;z-index:1">
+   <table aria-label="Opening hours">
+    <tbody id="horas"></tbody>
+   </table>
+   <p class="agora"><i></i><span data-estado>Mon to Sat 7am to 5pm, Sun 9am to 3pm</span></p>
+   <small>Holiday hours can change. The bakery posts them on Instagram.</small>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="l"><span class="m"><img src="logo.svg" width="48" height="48" alt=""></span><div><p style="color:var(--giz)">The Green Door Bakery</p><p>91 Manor Street, Stoneybatter, Dublin 7, D07 RK80</p></div></div>
+  <div><p>Photos from @thegreendoorbakery on Instagram.</p><p>Website by <a href="https://www.instagram.com/sentiero.ai/" target="_blank" rel="noopener">Sentiero AI</a></p></div>
+ </div>
+</footer>
+
+<div class="barra" aria-label="Quick actions">
+ <a class="btn btn-porta" href="#guardar" data-track="barra_guardar">Keep one for me</a>
+ <a class="btn btn-linha" href="https://www.google.com/maps/search/?api=1&amp;query=Green+Door+Bakery+91+Manor+St+Stoneybatter+Dublin+7" target="_blank" rel="noopener" data-track="barra_mapa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Directions</a>
+</div>
+
+<script>
+(function(){"use strict";
+// SETTINGS: the bakery's WhatsApp, country code + number, digits only. Google lists +353 89 474 9792 -> "353894749792". Empty in the preview.
+var WHATSAPP_NUMBER = "";
+var TZ = "Europe/Dublin";
+// Opening hours from the Instagram bio and Google: Mon-Sat 7am-5pm, Sun 9am-3pm (0 = Sunday)
+var HORAS = {0:[9,15],1:[7,17],2:[7,17],3:[7,17],4:[7,17],5:[7,17],6:[7,17]};
+var DIAS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+var MESES = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+// A few things seen on the counter (Instagram photos and press about the bakery). The bakery confirms what's in.
+var ITENS = [
+ {id:"loaf",nome:"Sourdough loaf",nota:"Bread"},
+ {id:"rolls",nome:"Bread rolls",nota:"Bread"},
+ {id:"swirl",nome:"Cinnamon swirl",nota:"Pastry"},
+ {id:"croissant",nome:"Croissant",nota:"Pastry"},
+ {id:"tart",nome:"Fruit tart",nota:"Tarts"},
+ {id:"eclair",nome:"Chocolate eclair",nota:"Pastry"}
+];
+var qtd = {};
+
+function $(s,c){return (c||document).querySelector(s)}
+function $$(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))}
+function wa(t){return "https://wa.me/"+WHATSAPP_NUMBER+(t?"?text="+encodeURIComponent(t):"")}
+function track(e,p){try{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:e},p||{}))}catch(x){}}
+
+/* hora de Dublin */
+function agora(){
+ var p={};new Intl.DateTimeFormat("en-GB",{timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+ var y=+p.year,m=+p.month,d=+p.day,h=+p.hour%24,mi=+p.minute;
+ return {y:y,m:m,d:d,min:h*60+mi,dow:new Date(Date.UTC(y,m-1,d)).getUTCDay()};
+}
+function hFmt(h){var hh=Math.floor(h),mm=Math.round((h-hh)*60);var s=(hh%12||12)+(mm?":"+(mm<10?"0":"")+mm:"");return s+(hh<12?"am":"pm")}
+function hLong(min){return hFmt(min/60)}
+
+function estado(){
+ var n=agora(),h=HORAS[n.dow],ab=h[0]*60,fe=h[1]*60,txt,placa,placa2,aberto=false;
+ if(n.min>=ab&&n.min<fe){
+  aberto=true;
+  txt=(fe-n.min<=45?"Open now, closing at ":"Open now, until ")+hFmt(h[1]);
+  placa="The door's open";placa2="Until "+hFmt(h[1])+" today";
+ }else if(n.min<ab){
+  txt="Closed now, opens at "+hFmt(h[0])+" today";
+  placa="The door's shut for now";placa2="Opens at "+hFmt(h[0])+" this morning";
+ }else{
+  var am=HORAS[(n.dow+1)%7];
+  txt="Closed now, opens at "+hFmt(am[0])+" tomorrow";
+  placa="The door's shut for the night";placa2="Back at "+hFmt(am[0])+" tomorrow";
+ }
+ document.documentElement.classList.toggle("aberto",aberto);
+ $$("[data-estado]").forEach(function(e){e.textContent=txt});
+ $("[data-placa]").textContent=placa;$("[data-placa2]").textContent=placa2;
+ return n;
+}
+
+/* tabela de horário */
+function tabela(){
+ var n=agora(),ord=[1,2,3,4,5,6,0],tb=$("#horas");tb.innerHTML="";
+ ord.forEach(function(d){
+  var tr=document.createElement("tr");if(d===n.dow)tr.className="hoje";
+  tr.innerHTML="<td>"+DIAS[d]+"</td><td>"+hFmt(HORAS[d][0])+" to "+hFmt(HORAS[d][1])+"</td>";
+  tb.appendChild(tr);
+ });
+}
+
+/* itens */
+function montaItens(){
+ var ul=$("#itens");
+ ITENS.forEach(function(it){
+  qtd[it.id]=0;
+  var li=document.createElement("li");li.dataset.id=it.id;
+  li.innerHTML='<span class="nome"><b>'+it.nome+'</b><span>'+it.nota+'</span></span>'+
+   '<span class="qtd"><button type="button" data-d="-1" aria-label="One less '+it.nome.toLowerCase()+'">&minus;</button>'+
+   '<output aria-live="polite" aria-label="'+it.nome+' quantity">0</output>'+
+   '<button type="button" data-d="1" aria-label="One more '+it.nome.toLowerCase()+'">+</button></span>';
+  ul.appendChild(li);
+ });
+ ul.addEventListener("click",function(e){
+  var b=e.target.closest("button[data-d]");if(!b)return;
+  var id=b.closest("li").dataset.id;muda(id,+b.dataset.d);
+ });
+}
+function muda(id,d){
+ qtd[id]=Math.max(0,Math.min(20,qtd[id]+d));
+ var li=$('#itens li[data-id="'+id+'"]');
+ li.querySelector("output").textContent=qtd[id];
+ li.classList.toggle("tem",qtd[id]>0);
+ li.querySelector('[data-d="-1"]').disabled=qtd[id]===0;
+ if(d>0)track("item_add",{item:id});
+ msg();
+}
+
+/* dias e horários de buscar */
+function dataTxt(y,m,d,dow){return DIAS[dow]+" "+d+" "+MESES[m-1]}
+function montaDias(){
+ var n=agora(),sel=$("#dia");sel.innerHTML="";
+ for(var i=0;i<8;i++){
+  var dt=new Date(Date.UTC(n.y,n.m-1,n.d+i)),dow=dt.getUTCDay(),h=HORAS[dow];
+  if(i===0&&n.min>h[1]*60-45)continue;
+  var o=document.createElement("option");
+  o.value=i;o.dataset.dow=dow;
+  o.dataset.txt=dataTxt(dt.getUTCFullYear(),dt.getUTCMonth()+1,dt.getUTCDate(),dow);
+  o.textContent=(i===0?"Today, ":i===1?"Tomorrow, ":"")+DIAS[dow].slice(0,3)+" "+dt.getUTCDate()+" "+MESES[dt.getUTCMonth()].slice(0,3);
+  sel.appendChild(o);
+ }
+ montaHoras();
+}
+function montaHoras(){
+ var n=agora(),o=$("#dia").selectedOptions[0],dow=+o.dataset.dow,h=HORAS[dow],sel=$("#hora"),ant=sel.value;sel.innerHTML="";
+ var ini=h[0]*60;if(o.value==="0")ini=Math.max(ini,Math.ceil((n.min+30)/30)*30);
+ for(var t=ini;t<=h[1]*60-30;t+=30){
+  var op=document.createElement("option");op.value=t;op.textContent=hLong(t);sel.appendChild(op);
+ }
+ if(ant&&sel.querySelector('option[value="'+ant+'"]'))sel.value=ant;
+ msg();
+}
+
+/* bolo: data mínima amanhã */
+function montaBolo(){
+ var n=agora(),dt=new Date(Date.UTC(n.y,n.m-1,n.d+1)),iso=dt.toISOString().slice(0,10);
+ $("#data-b").min=iso;
+}
+
+var aba="g";
+function msg(){
+ var t,falta="";
+ if(aba==="g"){
+  var linhas=[];
+  ITENS.forEach(function(it){if(qtd[it.id])linhas.push(qtd[it.id]+" x "+it.nome)});
+  var extra=$("#extra").value.trim();
+  var o=$("#dia").selectedOptions[0],hr=$("#hora").value,nome=$("#nome-g").value.trim();
+  t="Hi there, could you keep these aside for me?\n";
+  t+=linhas.length?linhas.join("\n")+"\n":"";
+  if(extra)t+=(linhas.length?"Also: ":"")+extra+"\n";
+  if(o&&hr)t+="\nI'll call in "+(o.value==="0"?"today, ":o.value==="1"?"tomorrow, ":"")+o.dataset.txt+", around "+hLong(+hr)+".";
+  if(nome)t+="\nName: "+nome;
+  t+="\nThanks!";
+  if(!linhas.length&&!extra)falta="Pick something from the counter or write what you'd like.";
+  else if(!nome)falta="Add your name so the bakery knows who it's for.";
+ }else{
+  var oc=$('input[name="oc"]:checked'),pp=$('input[name="pp"]:checked'),db=$("#data-b").value,nb=$("#nome-b").value.trim(),ideia=$("#ideia").value.trim();
+  t="Hi there, I'd like to ask about a cake.\n";
+  if(oc)t+="\nIt's for "+oc.value+".";
+  if(db){var p=db.split("-"),dd=new Date(Date.UTC(+p[0],+p[1]-1,+p[2]));t+="\nI'd need it on "+dataTxt(0,dd.getUTCMonth()+1,dd.getUTCDate(),dd.getUTCDay())+".";}
+  if(pp)t+="\nFor "+pp.value+" people, roughly.";
+  if(ideia)t+="\nIdeas: "+ideia;
+  t+="\n\nIs that something you could do?";
+  if(nb)t+="\nName: "+nb;
+  if(!db)falta="Add the day you need the cake.";
+  else if(!nb)falta="Add your name so the bakery knows who's asking.";
+ }
+ $("#msg").textContent=t;
+ var b=$("#enviar");b.href=wa(t);b.dataset.falta=falta;
+ if(!falta)$("#falta").hidden=true;
+ return t;
+}
+
+function abas(){
+ var bs=$$('[role="tab"]');
+ function sel(b){
+  bs.forEach(function(x){var on=x===b;x.setAttribute("aria-selected",on);x.tabIndex=on?0:-1;$("#"+x.getAttribute("aria-controls")).hidden=!on});
+  aba=b.id==="aba-g"?"g":"b";track("aba",{aba:aba});$("#falta").hidden=true;msg();
+ }
+ bs.forEach(function(b,i){
+  b.addEventListener("click",function(){sel(b)});
+  b.addEventListener("keydown",function(e){
+   if(e.key==="ArrowRight"||e.key==="ArrowLeft"){var o=bs[(i+(e.key==="ArrowRight"?1:bs.length-1))%bs.length];o.focus();sel(o)}
+  });
+ });
+}
+
+function init(){
+ estado();tabela();montaItens();montaDias();montaBolo();abas();
+ ITENS.forEach(function(it){$('#itens li[data-id="'+it.id+'"] [data-d="-1"]').disabled=true});
+ ["#extra","#nome-g","#data-b","#nome-b","#ideia"].forEach(function(s){$(s).addEventListener("input",msg)});
+ $("#hora").addEventListener("change",msg);
+ $("#dia").addEventListener("change",montaHoras);
+ $$('#ocasiao input,#pessoas input').forEach(function(i){i.addEventListener("change",msg)});
+ $$("[data-add]").forEach(function(b){
+  b.addEventListener("click",function(){
+   var id=b.dataset.add;
+   $$('[role="tab"]')[0].click();
+   if(!qtd[id])muda(id,1);
+   track("vitrine_add",{item:id});
+   $("#guardar").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+   setTimeout(function(){var bt=$('#itens li[data-id="'+id+'"] [data-d="1"]');if(bt)bt.focus({preventScroll:true})},600);
+  });
+ });
+ $("#enviar").addEventListener("click",function(e){
+  var t=msg(),f=this.dataset.falta;
+  if(f){e.preventDefault();var p=$("#falta");p.textContent=f;p.hidden=false;return}
+  track("whatsapp_click",{tipo:aba==="g"?"guardar":"bolo"});
+ });
+ $$("[data-track]").forEach(function(a){a.addEventListener("click",function(){track(a.dataset.track)})});
+ if(!WHATSAPP_NUMBER){var w=$("#wn");w.textContent="Preview: this button will open the shop's WhatsApp once it's live.";w.hidden=false}
+ msg();
+ setInterval(function(){estado();tabela()},60000);
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
+})();
+</script>
+</body>
+</html>
